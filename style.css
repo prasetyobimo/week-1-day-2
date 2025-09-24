@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Share Tech", sans-serif;
+    font-weight: 400;
+}
+
+body {
+    background: rgb(149, 228, 0);
+}
+
+.container-navbar {
+    width: 100%;
+    background: grey;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 10px purple;
+}
+
+.container-navbar .div-navbar {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.container-navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.container-navbar ul li {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.container-navbar ul li:hover {
+    color: purple;
+}
+
+.main-content {
+    max-width: 500;
+    margin: 50px auto;
+    padding: 20px;
+    background: grey;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px purple;
+    text-align: justify;
+}
+
+.section-content h1 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.section-content p {
+    color: black;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.contact {
+    background: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.contact:hover {
+    color: purple;
+}
+
+.cv {
+    text-decoration: none;
+    color: black;
+}
+
+.cv i {
+    margin-left: 5px;
+}
+
+.sosmed-icon {
+    margin-top: 20px;
+}
+
+.sosmed-icon a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 0 10px;
+}
+
+.sosmed-icon a:hover {
+    color: purple;
+}
+
+.section-card {
+    background: white;
+    margin: 40px auto 0;
+    width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px purple;
+}
+
+.section-card img {
+    width: 250px;
+    height: 30%;
+}
+
+.div-card {
+    background: rgb(206, 206, 206);
+    text-align: center;
+    padding: 15px;
+}
+
+.div-card h3 {
+    margin-bottom: 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.div-card p {
+    color: black;
+    font-size: 15px;
+}
