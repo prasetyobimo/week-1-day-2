@@ -90,6 +90,7 @@ body {
 }
 
 .sosmed-icon {
+    text-align: center;
     margin-top: 20px;
 }
 
@@ -106,7 +107,7 @@ body {
 
 .section-card {
     background: white;
-    margin: 40px auto 0;
+    margin: 20px auto 10px;
     width: 250px;
     border-radius: 10px;
     overflow: hidden;
